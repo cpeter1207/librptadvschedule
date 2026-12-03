@@ -4,10 +4,10 @@ Source: https://github.com/cpeter1207/librptadvschedule
 
 Files: *
 Copyright: 2026 Chris Peterson
-License: GPL-2.0-only
+License: GPL-2.0-or-later
  This program is free software: you can redistribute it and/or modify it under
  the terms of the GNU General Public License version 2 as published by the Free
- Software Foundation.
+ Software Foundation, either version 2 or (at your option) any later version.
  .
  On Debian systems, the complete text of the GNU General Public License version
  2 can be found in /usr/share/common-licenses/GPL-2.
@@ -20,14 +20,14 @@ Files: third_party/hron/src/eval/mod.rs
        third_party/hron/src/lib.rs
 Copyright: 2026 Prasanna Ram Venkatachalam (upstream material)
            2026 Chris Peterson (downstream modifications)
-License: MIT and GPL-2.0-only
+License: MIT and GPL-2.0-or-later
 Comment: The original upstream material retains its MIT license. The
  additions and modifications recorded in third_party/hron-2.2.1.patch
- are distributed under the provider's GPL-2.0-only license.
+ are distributed under the provider's GPL-2.0-or-later license.
 
 Files: third_party/hron/src/eval/captured.rs
 Copyright: 2026 Chris Peterson
-License: GPL-2.0-only
+License: GPL-2.0-or-later
 
 Files: jiff and jiff-core (compiled Rust dependencies)
 Copyright: 2015 Andrew Gallant
