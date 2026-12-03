@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: GPL-2.0-or-later
 //! Downstream captured-zone queries. The unmodified public entry points use
 //! native DST resolution and traverse their original complete search horizon.
 use super::*;

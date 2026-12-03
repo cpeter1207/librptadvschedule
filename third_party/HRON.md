@@ -6,7 +6,7 @@ unmodified archive SHA-256 is
 The published VCS revision is `cfe57bc4c1cde3d79d4289b3cc247d6407e9da4f`,
 at `rust/hron` in [simpllyf/hron](https://github.com/simpllyf/hron).
 The upstream license is in `hron/LICENSE`. The provider-owned changes are
-covered by the provider's GPL-2.0-only license. Cargo's local patch override
+covered by the provider's GPL-2.0-or-later license. Cargo's local patch override
 ensures direct Cargo and Debian builds use the same reviewed engine.
 
 To reproduce the changes, compare a hash-verified extraction of
